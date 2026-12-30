@@ -15,7 +15,7 @@ interface BorderBeamProps {
 
 const props = withDefaults(defineProps<BorderBeamProps>(), {
   size: 200,
-  duration: 15000,
+  duration: 15,
   anchor: 90,
   borderWidth: 1.5,
   colorFrom: "#ffaa40",
